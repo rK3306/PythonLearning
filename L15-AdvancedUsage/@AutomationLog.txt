@@ -1,0 +1,25 @@
+2024-06-16 17:11:55.587 test.py[109] 普通用户回复 -> Find Control Timeout(0s): {Name: '微信', ControlType: WindowControl}
+2024-06-16 17:13:28.450 test.py[109] 普通用户回复 -> Find Control Timeout(0s): {Name: '微信', ControlType: WindowControl}
+2024-06-16 17:15:05.926 test.py[109] 普通用户回复 -> Find Control Timeout(0s): {Name: '微信', ControlType: WindowControl}
+2024-06-16 17:17:29.359 test.py[109] 普通用户回复 -> Find Control Timeout(0s): {Name: '微信', ControlType: WindowControl}
+2024-06-16 17:17:36.870 test.py[109] 普通用户回复 -> Find Control Timeout(0s): {Name: '微信', ControlType: WindowControl}
+2024-06-16 17:18:29.668 test.py[109] 普通用户回复 -> Find Control Timeout(0s): {Name: '微信', ControlType: WindowControl}
+2024-06-16 17:19:11.880 test.py[141] 群聊用户回复 -> Find Control Timeout(0s): {Name: '微信', ControlType: WindowControl}
+2024-06-16 17:24:29.379 test.py[109] 普通用户回复 -> Find Control Timeout(0s): {Name: '微信', ControlType: WindowControl}
+2024-06-16 17:24:56.508 test.py[109] 普通用户回复 -> Find Control Timeout(0s): {Name: '微信', ControlType: WindowControl}
+2024-06-16 17:25:36.511 test.py[109] 普通用户回复 -> Find Control Timeout(0s): {Name: '微信', ControlType: WindowControl}
+2024-06-16 17:26:56.688 test.py[109] 普通用户回复 -> Find Control Timeout(0s): {Name: '微信', ControlType: WindowControl}
+2024-06-16 17:45:04.011 test.py[128] 普通用户回复 -> Find Control Timeout(0s): {Name: '消息', ControlType: ListControl}
+2024-06-16 17:49:50.174 test.py[128] 普通用户回复 -> Find Control Timeout(0s): {Name: '消息', ControlType: ListControl}
+2024-06-16 17:52:49.536 test.py[120] 普通用户回复 -> Find Control Timeout(0s): {Name: '微信', ControlType: WindowControl}
+2024-06-16 17:58:10.728 test.py[143] 普通用户回复 -> Can not move cursor. ListItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: ListItemControl}
+2024-06-16 17:58:18.606 test.py[143] 普通用户回复 -> Can not move cursor. ListItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: ListItemControl}
+2024-06-16 17:58:25.690 test.py[143] 普通用户回复 -> Can not move cursor. ListItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: ListItemControl}
+2024-06-16 17:58:33.162 test.py[143] 普通用户回复 -> Can not move cursor. ListItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: ListItemControl}
+2024-06-16 17:58:40.675 test.py[143] 普通用户回复 -> Can not move cursor. ListItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: ListItemControl}
+2024-06-16 17:58:48.071 test.py[143] 普通用户回复 -> Can not move cursor. ListItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: ListItemControl}
+2024-06-16 18:00:21.180 test.py[120] 普通用户回复 -> Find Control Timeout(0s): {Name: '微信', ControlType: WindowControl}
+2024-06-17 13:33:12.518 test.py[121] 普通用户回复 -> Find Control Timeout(0s): {Name: '微信', ControlType: WindowControl}
+2024-06-17 13:36:28.866 test.py[144] 普通用户回复 -> Can not move cursor. ListItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: ListItemControl}
+2024-06-17 13:39:31.265 test.py[144] 普通用户回复 -> Can not move cursor. ListItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {ControlType: ListItemControl}
+2024-06-17 13:39:52.554 test.py[144] 普通用户回复 -> 
